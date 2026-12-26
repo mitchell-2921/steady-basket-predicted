@@ -29,6 +29,7 @@ export const DRIFT_BAND = 0.015; // fraction of equity
 export const BRAKE_HALF = -0.012;
 export const BRAKE_FLAT = -0.02;
 export const PROFIT_LOCK = 0.015;
+export const MIN_NOTIONAL = 1; // USD; below this a fill is noise, not signal
 
 // Race sessions (ET): 2026-12-28, 29, 30. Returns 1|2|3 for the session
 // index, or 0 outside a session. Regular hours 09:30-16:00 ET.
@@ -109,7 +110,7 @@ export function planOrders({ now = new Date(), state, equity, startEquity, posit
       orders.push({ symbol, side: 'sell', notional: -delta, qty: Math.min(pos.qty, -delta / pos.markPrice) });
     }
   }
-  return orders;
+  return orders.filter((o) => o.notional >= MIN_NOTIONAL);
 }
 
 // MPPM(gamma) from daily returns, for local evaluation.
