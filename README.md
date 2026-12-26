@@ -1,5 +1,9 @@
 # Steady Basket — predicted-stocks-week-01
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/mitchell-2921/steady-basket-predicted/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/mitchell-2921/steady-basket-predicted/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 Entry for make.fun's "Race a live US equities bot on predicted.gg for a week"
 ($100 USDC, 25 places, scored by annualized MPPM gamma=10 over five NYSE
 daily splits). Paper trading only; no real money moves.
